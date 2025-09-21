@@ -1,0 +1,9 @@
+# Node modules
+/React_Frontend/node_modules
+/Backend_Code/node_modules
+
+# Environment variables
+/Backend_Code/.env
+
+# Zipped file
+*.zip
